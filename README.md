@@ -1,6 +1,6 @@
 # Quiet Delegate
 
-A Codex skill for handing off work without answering a stream of routine questions.
+A reusable skill for AI agents and coding assistants that need to finish delegated work without answering a stream of routine questions.
 
 > **You:** $quiet-delegate Fix the broken CSV export and prepare a release note.
 >
@@ -8,7 +8,7 @@ A Codex skill for handing off work without answering a stream of routine questio
 
 ## Install
 
-Clone this repository into your personal skills directory.
+Clone this repository into the skills directory used by your AI agent. The exact install location varies by product.
 
 **PowerShell**
 
@@ -22,7 +22,7 @@ git clone https://github.com/ab069/quiet-delegate.git "$HOME/.agents/skills/quie
 git clone https://github.com/ab069/quiet-delegate.git ~/.agents/skills/quiet-delegate
 ~~~
 
-Start a new Codex session and invoke it with `$quiet-delegate`. If the skill is missing, restart Codex. The skill provides instructions when selected. It does not grant permissions or change global settings.
+Start a new session in the supported agent and invoke it with `$quiet-delegate` or the agent's equivalent skill mechanism. If the skill is missing, restart the agent. The skill provides instructions when selected. It does not grant permissions or change global settings.
 
 ## Try three decisions
 

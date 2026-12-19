@@ -1,6 +1,6 @@
 ---
 name: quiet-delegate
-description: Carry a multi-step task through execution and verification when the user asks for minimal interruptions, independent decisions, or end-to-end ownership. Preserve requests for advice, drafts, or review only.
+description: Carry multi-step work through execution and verification across AI agents and coding assistants when the user asks for minimal interruptions, independent decisions, or end-to-end ownership. Preserve requests for advice, drafts, or review only.
 ---
 
 # Quiet Delegate
