@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quiet Delegate"
+  short_description: "Finish delegated tasks with fewer interruptions"
+  default_prompt: "Use $quiet-delegate to fix the failing tests and verify the result."
